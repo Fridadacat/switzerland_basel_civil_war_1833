@@ -13,3 +13,5 @@ Dieses Repository als Ordner `switzerland_basel_civil_war_1833` nach `triplea/do
 
 - Gemeindegrenzen: Bundesamt für Landestopografie swisstopo (swissBOUNDARIES3D), Bundesamt für Statistik
 - Hintergrund: «Karte vom Canton Basel», Andreas Kündig, 1851, am Rand ergänzt
+- Musik: «Z'Basel an mym Rhy» (Melodie Franz Abt) und Baselbieterlied (Volksweise), für diese Karte neu eingespielt
+- Schlachtgeräusche und Galopp: aus TripleA

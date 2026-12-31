@@ -742,6 +742,9 @@
     <unit name="Zeughaus"/>
     <unit name="Stadtmauer"/>
   </unitList>
+  <territoryEffectList>
+    <territoryEffect name="Schanze"/>
+  </territoryEffectList>
   <gamePlay>
     <delegate name="initDelegate" javaClass="games.strategy.triplea.delegate.InitializationDelegate" display="Initializing Delegates"/>
     <delegate name="battle" javaClass="games.strategy.triplea.delegate.BattleDelegate" display="Combat"/>
@@ -1088,6 +1091,7 @@
     </attachment>
     <attachment name="territoryAttachment" attachTo="Frenkendorf / Hülftenschanz" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
       <option name="production" value="7"/>
+      <option name="territoryEffect" value="Schanze"/>
       <option name="victoryCity" value="1"/>
     </attachment>
     <attachment name="territoryAttachment" attachTo="Füllinsdorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
@@ -1588,6 +1592,38 @@
       <option name="production" value="0"/>
       <option name="isImpassable" value="true"/>
     </attachment>
+    <!-- Huelftenschanz: Gelaendevorteil fuer den Verteidiger, kein Durchritt -->
+    <attachment name="territoryEffectAttachment" attachTo="Schanze" javaClass="games.strategy.triplea.attachments.TerritoryEffectAttachment" type="territoryEffect">
+      <option name="combatDefenseEffect" value="1:Infanterie:Artillerie"/>
+      <option name="noBlitz" value="Kavallerie"/>
+    </attachment>
+    <!-- Der 3. August: Angriff der Stadt auf Frenkendorf scheitert, Landsturm in Liestal (einmalig) -->
+    <attachment name="conditionAttachment_Angriff_Basel_Stadt" attachTo="Bezirk_Liestal" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="battle" value="Basel_Stadt:any:any:currentRound:Frenkendorf / Hülftenschanz"/>
+      <option name="alliedOwnershipTerritories" value="Liestal:Frenkendorf / Hülftenschanz" count="2"/>
+    </attachment>
+    <attachment name="conditionAttachment_Angriff_Basler_Gemeinden" attachTo="Bezirk_Liestal" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="battle" value="Basler_Gemeinden:any:any:currentRound:Frenkendorf / Hülftenschanz"/>
+      <option name="alliedOwnershipTerritories" value="Liestal:Frenkendorf / Hülftenschanz" count="2"/>
+    </attachment>
+    <attachment name="triggerAttachment_Landsturm" attachTo="Bezirk_Liestal" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="conditions" value="conditionAttachment_Angriff_Basel_Stadt:conditionAttachment_Angriff_Basler_Gemeinden"/>
+      <option name="conditionType" value="OR"/>
+      <option name="when" value="after:basel_StadtBattle"/>
+      <option name="when" value="after:basler_GemeindenBattle"/>
+      <option name="players" value="Bezirk_Liestal"/>
+      <option name="placement" value="Liestal:Infanterie" count="4"/>
+      <option name="uses" value="1"/>
+    </attachment>
+    <attachment name="triggerAttachment_Meldung_3_August" attachTo="Bezirk_Liestal" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="conditions" value="conditionAttachment_Angriff_Basel_Stadt:conditionAttachment_Angriff_Basler_Gemeinden"/>
+      <option name="conditionType" value="OR"/>
+      <option name="when" value="after:basel_StadtBattle"/>
+      <option name="when" value="after:basler_GemeindenBattle"/>
+      <option name="players" value="Basel_Stadt:Bezirk_Arlesheim:Basler_Gemeinden:Bezirk_Waldenburg:Bezirk_Liestal:Bezirk_Sissach"/>
+      <option name="notification" value="DRITTER_AUGUST"/>
+      <option name="uses" value="1"/>
+    </attachment>
     <!-- Sieg Stadt: Liestal und Frenkendorf (Huelftenschanz) plus 2 der uebrigen 3 Bezirkshauptorte -->
     <attachment name="conditionAttachment_Stadt_Pflicht" attachTo="Basel_Stadt" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="alliedOwnershipTerritories" value="Liestal:Frenkendorf / Hülftenschanz" count="2"/>
@@ -1697,7 +1733,6 @@
       <unitPlacement unitType="Infanterie" territory="Aesch" quantity="1" owner="Bezirk_Arlesheim"/>
       <unitPlacement unitType="Infanterie" territory="Allschwil" quantity="3" owner="Bezirk_Arlesheim"/>
       <unitPlacement unitType="Infanterie" territory="Anwil" quantity="1" owner="Basler_Gemeinden"/>
-      <unitPlacement unitType="Kavallerie" territory="Anwil" quantity="2" owner="Basler_Gemeinden"/>
       <unitPlacement unitType="Infanterie" territory="Arboldswil" quantity="2" owner="Basler_Gemeinden"/>
       <unitPlacement unitType="Infanterie" territory="Arisdorf" quantity="1" owner="Bezirk_Liestal"/>
       <unitPlacement unitType="Infanterie" territory="Arlesheim" quantity="7" owner="Bezirk_Arlesheim"/>
@@ -1731,8 +1766,8 @@
       <unitPlacement unitType="Artillerie" territory="Frenkendorf / Hülftenschanz" quantity="1" owner="Bezirk_Liestal"/>
       <unitPlacement unitType="Infanterie" territory="Füllinsdorf" quantity="1" owner="Bezirk_Liestal"/>
       <unitPlacement unitType="Infanterie" territory="Gelterkinden" quantity="6" owner="Basler_Gemeinden"/>
-      <unitPlacement unitType="Artillerie" territory="Gelterkinden" quantity="2" owner="Basler_Gemeinden"/>
-      <unitPlacement unitType="Kavallerie" territory="Gelterkinden" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Artillerie" territory="Gelterkinden" quantity="1" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Kavallerie" territory="Gelterkinden" quantity="1" owner="Basler_Gemeinden"/>
       <unitPlacement unitType="Zeughaus" territory="Gelterkinden" quantity="1" owner="Basler_Gemeinden"/>
       <unitPlacement unitType="Stadtmauer" territory="Gelterkinden" quantity="2" owner="Basler_Gemeinden"/>
       <unitPlacement unitType="Infanterie" territory="Giebenach" quantity="1" owner="Bezirk_Liestal"/>
