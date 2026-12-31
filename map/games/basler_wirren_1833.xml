@@ -1,0 +1,1850 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE game SYSTEM "game.dtd">
+<game>
+  <info name="Basler Wirren 1833" version="2.0"/>
+  <loader javaClass="games.strategy.triplea.TripleA"/>
+  <triplea minimumVersion="2.5"/>
+  <map>
+    <territory name="Basel"/>
+    <territory name="Bettingen"/>
+    <territory name="Kleinhüningen"/>
+    <territory name="Riehen"/>
+    <territory name="Anwil"/>
+    <territory name="Arboldswil"/>
+    <territory name="Bretzwil"/>
+    <territory name="Bubendorf"/>
+    <territory name="Diepflingen"/>
+    <territory name="Gelterkinden"/>
+    <territory name="Langenbruck"/>
+    <territory name="Lauwil"/>
+    <territory name="Lupsingen"/>
+    <territory name="Läufelfingen"/>
+    <territory name="Reigoldswil"/>
+    <territory name="Titterten"/>
+    <territory name="Ziefen"/>
+    <territory name="Aesch"/>
+    <territory name="Allschwil"/>
+    <territory name="Arlesheim"/>
+    <territory name="Benken"/>
+    <territory name="Biel"/>
+    <territory name="Binningen"/>
+    <territory name="Bottmingen"/>
+    <territory name="Ettingen"/>
+    <territory name="Muttenz"/>
+    <territory name="Münchenstein"/>
+    <territory name="Oberwil"/>
+    <territory name="Pfeffingen"/>
+    <territory name="Reinach"/>
+    <territory name="Schönenbuch"/>
+    <territory name="Therwil"/>
+    <territory name="Arisdorf"/>
+    <territory name="Augst"/>
+    <territory name="Frenkendorf / Hülftenschanz"/>
+    <territory name="Füllinsdorf"/>
+    <territory name="Giebenach"/>
+    <territory name="Hersberg"/>
+    <territory name="Lausen"/>
+    <territory name="Liestal"/>
+    <territory name="Olsberg"/>
+    <territory name="Pratteln"/>
+    <territory name="Ramlinsburg"/>
+    <territory name="Seltisberg"/>
+    <territory name="Buckten"/>
+    <territory name="Buus"/>
+    <territory name="Böckten"/>
+    <territory name="Hemmiken"/>
+    <territory name="Häfelfingen"/>
+    <territory name="Itingen"/>
+    <territory name="Kilchberg"/>
+    <territory name="Känerkinden"/>
+    <territory name="Maisprach"/>
+    <territory name="Nusshof"/>
+    <territory name="Oltingen"/>
+    <territory name="Ormalingen"/>
+    <territory name="Rickenbach"/>
+    <territory name="Rothenfluh"/>
+    <territory name="Rümlingen"/>
+    <territory name="Rünenberg"/>
+    <territory name="Sissach"/>
+    <territory name="Tecknau"/>
+    <territory name="Tenniken"/>
+    <territory name="Thürnen"/>
+    <territory name="Wenslingen"/>
+    <territory name="Wintersingen"/>
+    <territory name="Wittinsburg"/>
+    <territory name="Zeglingen"/>
+    <territory name="Zunzgen"/>
+    <territory name="Bennwil"/>
+    <territory name="Diegten"/>
+    <territory name="Eptingen"/>
+    <territory name="Hölstein"/>
+    <territory name="Lampenberg"/>
+    <territory name="Liedertswil"/>
+    <territory name="Niederdorf"/>
+    <territory name="Oberdorf"/>
+    <territory name="Waldenburg"/>
+    <territory name="Aarburg"/>
+    <territory name="Aedermannsdorf"/>
+    <territory name="Balsthal"/>
+    <territory name="Beinwil"/>
+    <territory name="Blauen"/>
+    <territory name="Breitenbach"/>
+    <territory name="Brislach"/>
+    <territory name="Burg im Leimental"/>
+    <territory name="Bärschwil"/>
+    <territory name="Bättwil"/>
+    <territory name="Büren"/>
+    <territory name="Büsserach"/>
+    <territory name="Châtillon"/>
+    <territory name="Corban"/>
+    <territory name="Courchapoix"/>
+    <territory name="Courrendlin"/>
+    <territory name="Courroux"/>
+    <territory name="Courtételle"/>
+    <territory name="Delémont"/>
+    <territory name="Develier"/>
+    <territory name="Dittingen"/>
+    <territory name="Dornach"/>
+    <territory name="Duggingen"/>
+    <territory name="Dulliken"/>
+    <territory name="Däniken"/>
+    <territory name="Ederswiler"/>
+    <territory name="Egerkingen"/>
+    <territory name="Eiken"/>
+    <territory name="Erlinsbach AG"/>
+    <territory name="Erlinsbach SO"/>
+    <territory name="Erschwil"/>
+    <territory name="Fehren"/>
+    <territory name="Frankreich"/>
+    <territory name="Gempen"/>
+    <territory name="Gipf-Oberfrick"/>
+    <territory name="Grellingen"/>
+    <territory name="Gretzenbach"/>
+    <territory name="Grindel"/>
+    <territory name="Grossherzogtum Baden"/>
+    <territory name="Gunzgen"/>
+    <territory name="Hauenstein-Ifenthal"/>
+    <territory name="Hellikon"/>
+    <territory name="Himmelried"/>
+    <territory name="Hochwald"/>
+    <territory name="Hofstetten"/>
+    <territory name="Holderbank"/>
+    <territory name="Hägendorf"/>
+    <territory name="Härkingen"/>
+    <territory name="Kaiseraugst"/>
+    <territory name="Kappel"/>
+    <territory name="Kienberg"/>
+    <territory name="Kleinlützel"/>
+    <territory name="Laufen Stadt"/>
+    <territory name="Laufen Vorstadt"/>
+    <territory name="Laupersdorf"/>
+    <territory name="Liesberg"/>
+    <territory name="Lostorf"/>
+    <territory name="Magden"/>
+    <territory name="Matzendorf"/>
+    <territory name="Meltingen"/>
+    <territory name="Mervelier"/>
+    <territory name="Mettembert"/>
+    <territory name="Metzerlen"/>
+    <territory name="Montsevelier"/>
+    <territory name="Movelier"/>
+    <territory name="Mumpf"/>
+    <territory name="Möhlin"/>
+    <territory name="Mümliswil-Ramiswil"/>
+    <territory name="Münchwilen"/>
+    <territory name="Nenzlingen"/>
+    <territory name="Niedergösgen"/>
+    <territory name="Nuglar-St. Pantaleon"/>
+    <territory name="Nunningen"/>
+    <territory name="Oberbuchsiten"/>
+    <territory name="Obergösgen"/>
+    <territory name="Obermumpf"/>
+    <territory name="Oftringen"/>
+    <territory name="Olsberg AG"/>
+    <territory name="Olten"/>
+    <territory name="Pleigne"/>
+    <territory name="Rebeuvelier"/>
+    <territory name="Rheinfelden"/>
+    <territory name="Rickenbach SO"/>
+    <territory name="Rodersdorf"/>
+    <territory name="Roggenburg"/>
+    <territory name="Rossemaison"/>
+    <territory name="Röschenz"/>
+    <territory name="Safenwil"/>
+    <territory name="Schelten"/>
+    <territory name="Schupfart"/>
+    <territory name="Seehof"/>
+    <territory name="Seewen"/>
+    <territory name="Sisseln"/>
+    <territory name="Soyhières"/>
+    <territory name="Starrkirch-Wil"/>
+    <territory name="Stein"/>
+    <territory name="Stüsslingen"/>
+    <territory name="Trimbach"/>
+    <territory name="Vellerat"/>
+    <territory name="Vermes"/>
+    <territory name="Vicques"/>
+    <territory name="Wahlen"/>
+    <territory name="Wallbach"/>
+    <territory name="Walterswil"/>
+    <territory name="Wangen bei Olten"/>
+    <territory name="Wegenstetten"/>
+    <territory name="Winznau"/>
+    <territory name="Wisen"/>
+    <territory name="Witterswil"/>
+    <territory name="Wittnau"/>
+    <territory name="Wölflinswil"/>
+    <territory name="Zeiningen"/>
+    <territory name="Zullwil"/>
+    <territory name="Zuzgen"/>
+    <territory name="Zwingen"/>
+    <connection t1="Aesch" t2="Dornach"/>
+    <connection t1="Aesch" t2="Duggingen"/>
+    <connection t1="Aesch" t2="Ettingen"/>
+    <connection t1="Aesch" t2="Pfeffingen"/>
+    <connection t1="Aesch" t2="Reinach"/>
+    <connection t1="Aesch" t2="Therwil"/>
+    <connection t1="Allschwil" t2="Basel"/>
+    <connection t1="Allschwil" t2="Binningen"/>
+    <connection t1="Allschwil" t2="Oberwil"/>
+    <connection t1="Allschwil" t2="Schönenbuch"/>
+    <connection t1="Anwil" t2="Oltingen"/>
+    <connection t1="Anwil" t2="Rothenfluh"/>
+    <connection t1="Arboldswil" t2="Bubendorf"/>
+    <connection t1="Arboldswil" t2="Niederdorf"/>
+    <connection t1="Arboldswil" t2="Reigoldswil"/>
+    <connection t1="Arboldswil" t2="Titterten"/>
+    <connection t1="Arboldswil" t2="Ziefen"/>
+    <connection t1="Arisdorf" t2="Füllinsdorf"/>
+    <connection t1="Arisdorf" t2="Giebenach"/>
+    <connection t1="Arisdorf" t2="Hersberg"/>
+    <connection t1="Arisdorf" t2="Liestal"/>
+    <connection t1="Arisdorf" t2="Olsberg"/>
+    <connection t1="Arlesheim" t2="Dornach"/>
+    <connection t1="Arlesheim" t2="Gempen"/>
+    <connection t1="Arlesheim" t2="Muttenz"/>
+    <connection t1="Arlesheim" t2="Münchenstein"/>
+    <connection t1="Arlesheim" t2="Reinach"/>
+    <connection t1="Augst" t2="Füllinsdorf"/>
+    <connection t1="Augst" t2="Giebenach"/>
+    <connection t1="Augst" t2="Pratteln"/>
+    <connection t1="Basel" t2="Binningen"/>
+    <connection t1="Basel" t2="Bottmingen"/>
+    <connection t1="Basel" t2="Kleinhüningen"/>
+    <connection t1="Basel" t2="Muttenz"/>
+    <connection t1="Basel" t2="Münchenstein"/>
+    <connection t1="Basel" t2="Reinach"/>
+    <connection t1="Basel" t2="Riehen"/>
+    <connection t1="Beinwil" t2="Erschwil"/>
+    <connection t1="Beinwil" t2="Lauwil"/>
+    <connection t1="Beinwil" t2="Meltingen"/>
+    <connection t1="Beinwil" t2="Nunningen"/>
+    <connection t1="Benken" t2="Biel"/>
+    <connection t1="Benken" t2="Bättwil"/>
+    <connection t1="Benken" t2="Witterswil"/>
+    <connection t1="Bennwil" t2="Diegten"/>
+    <connection t1="Bennwil" t2="Eptingen"/>
+    <connection t1="Bennwil" t2="Hölstein"/>
+    <connection t1="Bennwil" t2="Langenbruck"/>
+    <connection t1="Bennwil" t2="Niederdorf"/>
+    <connection t1="Bennwil" t2="Oberdorf"/>
+    <connection t1="Bettingen" t2="Riehen"/>
+    <connection t1="Biel" t2="Oberwil"/>
+    <connection t1="Biel" t2="Therwil"/>
+    <connection t1="Biel" t2="Witterswil"/>
+    <connection t1="Binningen" t2="Bottmingen"/>
+    <connection t1="Binningen" t2="Oberwil"/>
+    <connection t1="Blauen" t2="Dittingen"/>
+    <connection t1="Blauen" t2="Ettingen"/>
+    <connection t1="Blauen" t2="Hofstetten"/>
+    <connection t1="Blauen" t2="Metzerlen"/>
+    <connection t1="Blauen" t2="Nenzlingen"/>
+    <connection t1="Blauen" t2="Zwingen"/>
+    <connection t1="Bottmingen" t2="Oberwil"/>
+    <connection t1="Bottmingen" t2="Reinach"/>
+    <connection t1="Breitenbach" t2="Brislach"/>
+    <connection t1="Breitenbach" t2="Büsserach"/>
+    <connection t1="Breitenbach" t2="Fehren"/>
+    <connection t1="Breitenbach" t2="Himmelried"/>
+    <connection t1="Breitenbach" t2="Nunningen"/>
+    <connection t1="Breitenbach" t2="Wahlen"/>
+    <connection t1="Bretzwil" t2="Lauwil"/>
+    <connection t1="Bretzwil" t2="Nunningen"/>
+    <connection t1="Bretzwil" t2="Reigoldswil"/>
+    <connection t1="Bretzwil" t2="Seewen"/>
+    <connection t1="Brislach" t2="Grellingen"/>
+    <connection t1="Brislach" t2="Himmelried"/>
+    <connection t1="Brislach" t2="Laufen Vorstadt"/>
+    <connection t1="Brislach" t2="Nenzlingen"/>
+    <connection t1="Brislach" t2="Wahlen"/>
+    <connection t1="Brislach" t2="Zwingen"/>
+    <connection t1="Bubendorf" t2="Lampenberg"/>
+    <connection t1="Bubendorf" t2="Lausen"/>
+    <connection t1="Bubendorf" t2="Liestal"/>
+    <connection t1="Bubendorf" t2="Lupsingen"/>
+    <connection t1="Bubendorf" t2="Niederdorf"/>
+    <connection t1="Bubendorf" t2="Ramlinsburg"/>
+    <connection t1="Bubendorf" t2="Seltisberg"/>
+    <connection t1="Bubendorf" t2="Ziefen"/>
+    <connection t1="Buckten" t2="Häfelfingen"/>
+    <connection t1="Buckten" t2="Känerkinden"/>
+    <connection t1="Buckten" t2="Läufelfingen"/>
+    <connection t1="Buckten" t2="Rümlingen"/>
+    <connection t1="Buckten" t2="Wittinsburg"/>
+    <connection t1="Burg im Leimental" t2="Kleinlützel"/>
+    <connection t1="Burg im Leimental" t2="Metzerlen"/>
+    <connection t1="Burg im Leimental" t2="Röschenz"/>
+    <connection t1="Buus" t2="Hemmiken"/>
+    <connection t1="Buus" t2="Maisprach"/>
+    <connection t1="Buus" t2="Ormalingen"/>
+    <connection t1="Buus" t2="Rickenbach"/>
+    <connection t1="Buus" t2="Wintersingen"/>
+    <connection t1="Bärschwil" t2="Grindel"/>
+    <connection t1="Bärschwil" t2="Laufen Vorstadt"/>
+    <connection t1="Bärschwil" t2="Liesberg"/>
+    <connection t1="Bättwil" t2="Hofstetten"/>
+    <connection t1="Bättwil" t2="Witterswil"/>
+    <connection t1="Böckten" t2="Gelterkinden"/>
+    <connection t1="Böckten" t2="Rickenbach"/>
+    <connection t1="Böckten" t2="Sissach"/>
+    <connection t1="Böckten" t2="Thürnen"/>
+    <connection t1="Büren" t2="Gempen"/>
+    <connection t1="Büren" t2="Hochwald"/>
+    <connection t1="Büren" t2="Lupsingen"/>
+    <connection t1="Büren" t2="Nuglar-St. Pantaleon"/>
+    <connection t1="Büren" t2="Seewen"/>
+    <connection t1="Büsserach" t2="Erschwil"/>
+    <connection t1="Büsserach" t2="Fehren"/>
+    <connection t1="Büsserach" t2="Grindel"/>
+    <connection t1="Büsserach" t2="Meltingen"/>
+    <connection t1="Büsserach" t2="Wahlen"/>
+    <connection t1="Diegten" t2="Eptingen"/>
+    <connection t1="Diegten" t2="Hölstein"/>
+    <connection t1="Diegten" t2="Känerkinden"/>
+    <connection t1="Diegten" t2="Läufelfingen"/>
+    <connection t1="Diegten" t2="Tenniken"/>
+    <connection t1="Diegten" t2="Wittinsburg"/>
+    <connection t1="Diepflingen" t2="Gelterkinden"/>
+    <connection t1="Diepflingen" t2="Thürnen"/>
+    <connection t1="Diepflingen" t2="Wittinsburg"/>
+    <connection t1="Dittingen" t2="Laufen Vorstadt"/>
+    <connection t1="Dittingen" t2="Metzerlen"/>
+    <connection t1="Dittingen" t2="Röschenz"/>
+    <connection t1="Dittingen" t2="Zwingen"/>
+    <connection t1="Dornach" t2="Duggingen"/>
+    <connection t1="Dornach" t2="Gempen"/>
+    <connection t1="Dornach" t2="Hochwald"/>
+    <connection t1="Dornach" t2="Reinach"/>
+    <connection t1="Duggingen" t2="Grellingen"/>
+    <connection t1="Duggingen" t2="Himmelried"/>
+    <connection t1="Duggingen" t2="Hochwald"/>
+    <connection t1="Duggingen" t2="Pfeffingen"/>
+    <connection t1="Duggingen" t2="Seewen"/>
+    <connection t1="Eptingen" t2="Langenbruck"/>
+    <connection t1="Eptingen" t2="Läufelfingen"/>
+    <connection t1="Erschwil" t2="Grindel"/>
+    <connection t1="Erschwil" t2="Meltingen"/>
+    <connection t1="Ettingen" t2="Hofstetten"/>
+    <connection t1="Ettingen" t2="Pfeffingen"/>
+    <connection t1="Ettingen" t2="Therwil"/>
+    <connection t1="Ettingen" t2="Witterswil"/>
+    <connection t1="Fehren" t2="Meltingen"/>
+    <connection t1="Fehren" t2="Zullwil"/>
+    <connection t1="Frenkendorf / Hülftenschanz" t2="Füllinsdorf"/>
+    <connection t1="Frenkendorf / Hülftenschanz" t2="Gempen"/>
+    <connection t1="Frenkendorf / Hülftenschanz" t2="Liestal"/>
+    <connection t1="Frenkendorf / Hülftenschanz" t2="Nuglar-St. Pantaleon"/>
+    <connection t1="Frenkendorf / Hülftenschanz" t2="Pratteln"/>
+    <connection t1="Füllinsdorf" t2="Giebenach"/>
+    <connection t1="Füllinsdorf" t2="Liestal"/>
+    <connection t1="Füllinsdorf" t2="Pratteln"/>
+    <connection t1="Gelterkinden" t2="Ormalingen"/>
+    <connection t1="Gelterkinden" t2="Rickenbach"/>
+    <connection t1="Gelterkinden" t2="Rümlingen"/>
+    <connection t1="Gelterkinden" t2="Rünenberg"/>
+    <connection t1="Gelterkinden" t2="Tecknau"/>
+    <connection t1="Gelterkinden" t2="Thürnen"/>
+    <connection t1="Gelterkinden" t2="Wittinsburg"/>
+    <connection t1="Gempen" t2="Hochwald"/>
+    <connection t1="Gempen" t2="Muttenz"/>
+    <connection t1="Gempen" t2="Nuglar-St. Pantaleon"/>
+    <connection t1="Grellingen" t2="Himmelried"/>
+    <connection t1="Grellingen" t2="Nenzlingen"/>
+    <connection t1="Grellingen" t2="Pfeffingen"/>
+    <connection t1="Grindel" t2="Laufen Vorstadt"/>
+    <connection t1="Grindel" t2="Wahlen"/>
+    <connection t1="Hemmiken" t2="Ormalingen"/>
+    <connection t1="Hemmiken" t2="Rothenfluh"/>
+    <connection t1="Hersberg" t2="Lausen"/>
+    <connection t1="Hersberg" t2="Liestal"/>
+    <connection t1="Hersberg" t2="Nusshof"/>
+    <connection t1="Hersberg" t2="Sissach"/>
+    <connection t1="Himmelried" t2="Nunningen"/>
+    <connection t1="Himmelried" t2="Seewen"/>
+    <connection t1="Hochwald" t2="Seewen"/>
+    <connection t1="Hofstetten" t2="Metzerlen"/>
+    <connection t1="Hofstetten" t2="Witterswil"/>
+    <connection t1="Häfelfingen" t2="Läufelfingen"/>
+    <connection t1="Häfelfingen" t2="Rümlingen"/>
+    <connection t1="Häfelfingen" t2="Rünenberg"/>
+    <connection t1="Häfelfingen" t2="Zeglingen"/>
+    <connection t1="Hölstein" t2="Lampenberg"/>
+    <connection t1="Hölstein" t2="Niederdorf"/>
+    <connection t1="Hölstein" t2="Ramlinsburg"/>
+    <connection t1="Hölstein" t2="Tenniken"/>
+    <connection t1="Hölstein" t2="Zunzgen"/>
+    <connection t1="Itingen" t2="Lausen"/>
+    <connection t1="Itingen" t2="Ramlinsburg"/>
+    <connection t1="Itingen" t2="Sissach"/>
+    <connection t1="Itingen" t2="Zunzgen"/>
+    <connection t1="Kilchberg" t2="Rünenberg"/>
+    <connection t1="Kilchberg" t2="Tecknau"/>
+    <connection t1="Kilchberg" t2="Wenslingen"/>
+    <connection t1="Kilchberg" t2="Zeglingen"/>
+    <connection t1="Kleinlützel" t2="Liesberg"/>
+    <connection t1="Kleinlützel" t2="Roggenburg"/>
+    <connection t1="Kleinlützel" t2="Röschenz"/>
+    <connection t1="Känerkinden" t2="Läufelfingen"/>
+    <connection t1="Känerkinden" t2="Wittinsburg"/>
+    <connection t1="Lampenberg" t2="Niederdorf"/>
+    <connection t1="Langenbruck" t2="Oberdorf"/>
+    <connection t1="Langenbruck" t2="Waldenburg"/>
+    <connection t1="Laufen Stadt" t2="Laufen Vorstadt"/>
+    <connection t1="Laufen Vorstadt" t2="Liesberg"/>
+    <connection t1="Laufen Vorstadt" t2="Röschenz"/>
+    <connection t1="Laufen Vorstadt" t2="Wahlen"/>
+    <connection t1="Laufen Vorstadt" t2="Zwingen"/>
+    <connection t1="Lausen" t2="Liestal"/>
+    <connection t1="Lausen" t2="Ramlinsburg"/>
+    <connection t1="Lausen" t2="Sissach"/>
+    <connection t1="Lauwil" t2="Nunningen"/>
+    <connection t1="Lauwil" t2="Reigoldswil"/>
+    <connection t1="Liedertswil" t2="Oberdorf"/>
+    <connection t1="Liedertswil" t2="Reigoldswil"/>
+    <connection t1="Liedertswil" t2="Titterten"/>
+    <connection t1="Liedertswil" t2="Waldenburg"/>
+    <connection t1="Liesberg" t2="Röschenz"/>
+    <connection t1="Liestal" t2="Nuglar-St. Pantaleon"/>
+    <connection t1="Liestal" t2="Seltisberg"/>
+    <connection t1="Lupsingen" t2="Nuglar-St. Pantaleon"/>
+    <connection t1="Lupsingen" t2="Seltisberg"/>
+    <connection t1="Lupsingen" t2="Ziefen"/>
+    <connection t1="Maisprach" t2="Wintersingen"/>
+    <connection t1="Meltingen" t2="Nunningen"/>
+    <connection t1="Meltingen" t2="Zullwil"/>
+    <connection t1="Metzerlen" t2="Rodersdorf"/>
+    <connection t1="Metzerlen" t2="Röschenz"/>
+    <connection t1="Muttenz" t2="Münchenstein"/>
+    <connection t1="Muttenz" t2="Pratteln"/>
+    <connection t1="Münchenstein" t2="Reinach"/>
+    <connection t1="Nenzlingen" t2="Pfeffingen"/>
+    <connection t1="Nenzlingen" t2="Zwingen"/>
+    <connection t1="Niederdorf" t2="Oberdorf"/>
+    <connection t1="Niederdorf" t2="Titterten"/>
+    <connection t1="Nuglar-St. Pantaleon" t2="Seltisberg"/>
+    <connection t1="Nunningen" t2="Seewen"/>
+    <connection t1="Nunningen" t2="Zullwil"/>
+    <connection t1="Nusshof" t2="Sissach"/>
+    <connection t1="Nusshof" t2="Wintersingen"/>
+    <connection t1="Oberdorf" t2="Titterten"/>
+    <connection t1="Oberdorf" t2="Waldenburg"/>
+    <connection t1="Oberwil" t2="Reinach"/>
+    <connection t1="Oberwil" t2="Therwil"/>
+    <connection t1="Oltingen" t2="Wenslingen"/>
+    <connection t1="Oltingen" t2="Zeglingen"/>
+    <connection t1="Ormalingen" t2="Rickenbach"/>
+    <connection t1="Ormalingen" t2="Rothenfluh"/>
+    <connection t1="Ormalingen" t2="Tecknau"/>
+    <connection t1="Ormalingen" t2="Wenslingen"/>
+    <connection t1="Ramlinsburg" t2="Zunzgen"/>
+    <connection t1="Reigoldswil" t2="Seewen"/>
+    <connection t1="Reigoldswil" t2="Titterten"/>
+    <connection t1="Reigoldswil" t2="Waldenburg"/>
+    <connection t1="Reigoldswil" t2="Ziefen"/>
+    <connection t1="Reinach" t2="Therwil"/>
+    <connection t1="Rickenbach" t2="Sissach"/>
+    <connection t1="Rickenbach" t2="Wintersingen"/>
+    <connection t1="Rothenfluh" t2="Wenslingen"/>
+    <connection t1="Rümlingen" t2="Rünenberg"/>
+    <connection t1="Rümlingen" t2="Wittinsburg"/>
+    <connection t1="Rünenberg" t2="Tecknau"/>
+    <connection t1="Rünenberg" t2="Zeglingen"/>
+    <connection t1="Seewen" t2="Ziefen"/>
+    <connection t1="Sissach" t2="Thürnen"/>
+    <connection t1="Sissach" t2="Wintersingen"/>
+    <connection t1="Sissach" t2="Zunzgen"/>
+    <connection t1="Tecknau" t2="Wenslingen"/>
+    <connection t1="Tenniken" t2="Thürnen"/>
+    <connection t1="Tenniken" t2="Wittinsburg"/>
+    <connection t1="Tenniken" t2="Zunzgen"/>
+    <connection t1="Therwil" t2="Witterswil"/>
+    <connection t1="Thürnen" t2="Zunzgen"/>
+    <connection t1="Wenslingen" t2="Zeglingen"/>
+    <connection t1="Grossherzogtum Baden" t2="Muttenz"/>
+    <connection t1="Grossherzogtum Baden" t2="Riehen"/>
+    <connection t1="Grossherzogtum Baden" t2="Pratteln"/>
+    <connection t1="Grossherzogtum Baden" t2="Bettingen"/>
+    <connection t1="Grossherzogtum Baden" t2="Augst"/>
+    <connection t1="Grossherzogtum Baden" t2="Kleinhüningen"/>
+    <connection t1="Grossherzogtum Baden" t2="Basel"/>
+    <connection t1="Grossherzogtum Baden" t2="Frankreich"/>
+    <connection t1="Frankreich" t2="Kleinlützel"/>
+    <connection t1="Frankreich" t2="Allschwil"/>
+    <connection t1="Frankreich" t2="Oberwil"/>
+    <connection t1="Frankreich" t2="Roggenburg"/>
+    <connection t1="Frankreich" t2="Rodersdorf"/>
+    <connection t1="Frankreich" t2="Burg im Leimental"/>
+    <connection t1="Frankreich" t2="Bättwil"/>
+    <connection t1="Frankreich" t2="Schönenbuch"/>
+    <connection t1="Frankreich" t2="Kleinhüningen"/>
+    <connection t1="Frankreich" t2="Basel"/>
+    <connection t1="Frankreich" t2="Biel"/>
+    <connection t1="Frankreich" t2="Benken"/>
+    <connection t1="Frankreich" t2="Hofstetten"/>
+    <connection t1="Frankreich" t2="Metzerlen"/>
+    <connection t1="Frankreich" t2="Grossherzogtum Baden"/>
+    <connection t1="Vicques" t2="Bärschwil"/>
+    <connection t1="Vicques" t2="Vermes"/>
+    <connection t1="Vicques" t2="Rebeuvelier"/>
+    <connection t1="Vicques" t2="Courroux"/>
+    <connection t1="Vicques" t2="Courchapoix"/>
+    <connection t1="Vermes" t2="Corban"/>
+    <connection t1="Vermes" t2="Rebeuvelier"/>
+    <connection t1="Vermes" t2="Mervelier"/>
+    <connection t1="Vermes" t2="Seehof"/>
+    <connection t1="Vermes" t2="Courchapoix"/>
+    <connection t1="Vermes" t2="Schelten"/>
+    <connection t1="Montsevelier" t2="Beinwil"/>
+    <connection t1="Montsevelier" t2="Bärschwil"/>
+    <connection t1="Montsevelier" t2="Erschwil"/>
+    <connection t1="Montsevelier" t2="Grindel"/>
+    <connection t1="Montsevelier" t2="Corban"/>
+    <connection t1="Montsevelier" t2="Mervelier"/>
+    <connection t1="Corban" t2="Bärschwil"/>
+    <connection t1="Corban" t2="Mervelier"/>
+    <connection t1="Corban" t2="Courchapoix"/>
+    <connection t1="Mümliswil-Ramiswil" t2="Beinwil"/>
+    <connection t1="Mümliswil-Ramiswil" t2="Langenbruck"/>
+    <connection t1="Mümliswil-Ramiswil" t2="Reigoldswil"/>
+    <connection t1="Mümliswil-Ramiswil" t2="Waldenburg"/>
+    <connection t1="Mümliswil-Ramiswil" t2="Lauwil"/>
+    <connection t1="Mümliswil-Ramiswil" t2="Balsthal"/>
+    <connection t1="Mümliswil-Ramiswil" t2="Laupersdorf"/>
+    <connection t1="Mümliswil-Ramiswil" t2="Aedermannsdorf"/>
+    <connection t1="Mümliswil-Ramiswil" t2="Matzendorf"/>
+    <connection t1="Mümliswil-Ramiswil" t2="Holderbank"/>
+    <connection t1="Delémont" t2="Courrendlin"/>
+    <connection t1="Delémont" t2="Courroux"/>
+    <connection t1="Delémont" t2="Courtételle"/>
+    <connection t1="Delémont" t2="Develier"/>
+    <connection t1="Delémont" t2="Soyhières"/>
+    <connection t1="Delémont" t2="Mettembert"/>
+    <connection t1="Delémont" t2="Rossemaison"/>
+    <connection t1="Vellerat" t2="Courrendlin"/>
+    <connection t1="Rebeuvelier" t2="Courrendlin"/>
+    <connection t1="Rebeuvelier" t2="Courroux"/>
+    <connection t1="Courrendlin" t2="Courroux"/>
+    <connection t1="Courrendlin" t2="Châtillon"/>
+    <connection t1="Courrendlin" t2="Rossemaison"/>
+    <connection t1="Courroux" t2="Liesberg"/>
+    <connection t1="Courroux" t2="Bärschwil"/>
+    <connection t1="Courroux" t2="Soyhières"/>
+    <connection t1="Möhlin" t2="Maisprach"/>
+    <connection t1="Möhlin" t2="Grossherzogtum Baden"/>
+    <connection t1="Möhlin" t2="Rheinfelden"/>
+    <connection t1="Möhlin" t2="Zeiningen"/>
+    <connection t1="Möhlin" t2="Magden"/>
+    <connection t1="Möhlin" t2="Wallbach"/>
+    <connection t1="Pleigne" t2="Roggenburg"/>
+    <connection t1="Pleigne" t2="Frankreich"/>
+    <connection t1="Pleigne" t2="Movelier"/>
+    <connection t1="Pleigne" t2="Ederswiler"/>
+    <connection t1="Rheinfelden" t2="Grossherzogtum Baden"/>
+    <connection t1="Rheinfelden" t2="Magden"/>
+    <connection t1="Rheinfelden" t2="Kaiseraugst"/>
+    <connection t1="Rheinfelden" t2="Olsberg AG"/>
+    <connection t1="Balsthal" t2="Laupersdorf"/>
+    <connection t1="Balsthal" t2="Oberbuchsiten"/>
+    <connection t1="Balsthal" t2="Holderbank"/>
+    <connection t1="Laupersdorf" t2="Matzendorf"/>
+    <connection t1="Hägendorf" t2="Langenbruck"/>
+    <connection t1="Hägendorf" t2="Eptingen"/>
+    <connection t1="Hägendorf" t2="Egerkingen"/>
+    <connection t1="Hägendorf" t2="Hauenstein-Ifenthal"/>
+    <connection t1="Hägendorf" t2="Kappel"/>
+    <connection t1="Hägendorf" t2="Gunzgen"/>
+    <connection t1="Hägendorf" t2="Rickenbach SO"/>
+    <connection t1="Courtételle" t2="Develier"/>
+    <connection t1="Courtételle" t2="Châtillon"/>
+    <connection t1="Courtételle" t2="Rossemaison"/>
+    <connection t1="Lostorf" t2="Zeglingen"/>
+    <connection t1="Lostorf" t2="Stüsslingen"/>
+    <connection t1="Lostorf" t2="Trimbach"/>
+    <connection t1="Lostorf" t2="Wisen"/>
+    <connection t1="Lostorf" t2="Niedergösgen"/>
+    <connection t1="Lostorf" t2="Winznau"/>
+    <connection t1="Lostorf" t2="Obergösgen"/>
+    <connection t1="Aedermannsdorf" t2="Beinwil"/>
+    <connection t1="Aedermannsdorf" t2="Matzendorf"/>
+    <connection t1="Aedermannsdorf" t2="Seehof"/>
+    <connection t1="Aedermannsdorf" t2="Schelten"/>
+    <connection t1="Oftringen" t2="Dulliken"/>
+    <connection t1="Oftringen" t2="Safenwil"/>
+    <connection t1="Oftringen" t2="Walterswil"/>
+    <connection t1="Oftringen" t2="Aarburg"/>
+    <connection t1="Oftringen" t2="Starrkirch-Wil"/>
+    <connection t1="Olten" t2="Trimbach"/>
+    <connection t1="Olten" t2="Wangen bei Olten"/>
+    <connection t1="Olten" t2="Dulliken"/>
+    <connection t1="Olten" t2="Kappel"/>
+    <connection t1="Olten" t2="Aarburg"/>
+    <connection t1="Olten" t2="Winznau"/>
+    <connection t1="Olten" t2="Starrkirch-Wil"/>
+    <connection t1="Zeiningen" t2="Buus"/>
+    <connection t1="Zeiningen" t2="Maisprach"/>
+    <connection t1="Zeiningen" t2="Zuzgen"/>
+    <connection t1="Zeiningen" t2="Wallbach"/>
+    <connection t1="Zeiningen" t2="Mumpf"/>
+    <connection t1="Wittnau" t2="Rothenfluh"/>
+    <connection t1="Wittnau" t2="Anwil"/>
+    <connection t1="Wittnau" t2="Gipf-Oberfrick"/>
+    <connection t1="Wittnau" t2="Wölflinswil"/>
+    <connection t1="Wittnau" t2="Kienberg"/>
+    <connection t1="Wittnau" t2="Wegenstetten"/>
+    <connection t1="Magden" t2="Wintersingen"/>
+    <connection t1="Magden" t2="Maisprach"/>
+    <connection t1="Magden" t2="Nusshof"/>
+    <connection t1="Magden" t2="Hersberg"/>
+    <connection t1="Magden" t2="Olsberg AG"/>
+    <connection t1="Gipf-Oberfrick" t2="Schupfart"/>
+    <connection t1="Erlinsbach AG" t2="Erlinsbach SO"/>
+    <connection t1="Erlinsbach AG" t2="Kienberg"/>
+    <connection t1="Mervelier" t2="Beinwil"/>
+    <connection t1="Mervelier" t2="Schelten"/>
+    <connection t1="Wölflinswil" t2="Kienberg"/>
+    <connection t1="Oberbuchsiten" t2="Holderbank"/>
+    <connection t1="Oberbuchsiten" t2="Egerkingen"/>
+    <connection t1="Erlinsbach SO" t2="Oltingen"/>
+    <connection t1="Erlinsbach SO" t2="Kienberg"/>
+    <connection t1="Erlinsbach SO" t2="Stüsslingen"/>
+    <connection t1="Kienberg" t2="Oltingen"/>
+    <connection t1="Kienberg" t2="Anwil"/>
+    <connection t1="Zuzgen" t2="Buus"/>
+    <connection t1="Zuzgen" t2="Hellikon"/>
+    <connection t1="Zuzgen" t2="Obermumpf"/>
+    <connection t1="Zuzgen" t2="Mumpf"/>
+    <connection t1="Stüsslingen" t2="Zeglingen"/>
+    <connection t1="Stüsslingen" t2="Oltingen"/>
+    <connection t1="Stüsslingen" t2="Niedergösgen"/>
+    <connection t1="Movelier" t2="Roggenburg"/>
+    <connection t1="Movelier" t2="Soyhières"/>
+    <connection t1="Movelier" t2="Ederswiler"/>
+    <connection t1="Movelier" t2="Mettembert"/>
+    <connection t1="Holderbank" t2="Langenbruck"/>
+    <connection t1="Holderbank" t2="Egerkingen"/>
+    <connection t1="Trimbach" t2="Wangen bei Olten"/>
+    <connection t1="Trimbach" t2="Hauenstein-Ifenthal"/>
+    <connection t1="Trimbach" t2="Wisen"/>
+    <connection t1="Trimbach" t2="Winznau"/>
+    <connection t1="Soyhières" t2="Liesberg"/>
+    <connection t1="Soyhières" t2="Roggenburg"/>
+    <connection t1="Soyhières" t2="Mettembert"/>
+    <connection t1="Wegenstetten" t2="Rothenfluh"/>
+    <connection t1="Wegenstetten" t2="Hemmiken"/>
+    <connection t1="Wegenstetten" t2="Schupfart"/>
+    <connection t1="Wegenstetten" t2="Hellikon"/>
+    <connection t1="Eiken" t2="Schupfart"/>
+    <connection t1="Eiken" t2="Sisseln"/>
+    <connection t1="Eiken" t2="Münchwilen"/>
+    <connection t1="Schupfart" t2="Hellikon"/>
+    <connection t1="Schupfart" t2="Obermumpf"/>
+    <connection t1="Schupfart" t2="Münchwilen"/>
+    <connection t1="Hellikon" t2="Buus"/>
+    <connection t1="Hellikon" t2="Hemmiken"/>
+    <connection t1="Hellikon" t2="Obermumpf"/>
+    <connection t1="Wangen bei Olten" t2="Hauenstein-Ifenthal"/>
+    <connection t1="Wangen bei Olten" t2="Kappel"/>
+    <connection t1="Wangen bei Olten" t2="Rickenbach SO"/>
+    <connection t1="Egerkingen" t2="Langenbruck"/>
+    <connection t1="Egerkingen" t2="Härkingen"/>
+    <connection t1="Egerkingen" t2="Gunzgen"/>
+    <connection t1="Courchapoix" t2="Bärschwil"/>
+    <connection t1="Dulliken" t2="Däniken"/>
+    <connection t1="Dulliken" t2="Walterswil"/>
+    <connection t1="Dulliken" t2="Winznau"/>
+    <connection t1="Dulliken" t2="Obergösgen"/>
+    <connection t1="Dulliken" t2="Starrkirch-Wil"/>
+    <connection t1="Safenwil" t2="Walterswil"/>
+    <connection t1="Gretzenbach" t2="Däniken"/>
+    <connection t1="Gretzenbach" t2="Niedergösgen"/>
+    <connection t1="Schelten" t2="Beinwil"/>
+    <connection t1="Härkingen" t2="Gunzgen"/>
+    <connection t1="Däniken" t2="Walterswil"/>
+    <connection t1="Däniken" t2="Niedergösgen"/>
+    <connection t1="Däniken" t2="Obergösgen"/>
+    <connection t1="Hauenstein-Ifenthal" t2="Eptingen"/>
+    <connection t1="Hauenstein-Ifenthal" t2="Läufelfingen"/>
+    <connection t1="Hauenstein-Ifenthal" t2="Wisen"/>
+    <connection t1="Hauenstein-Ifenthal" t2="Rickenbach SO"/>
+    <connection t1="Châtillon" t2="Rossemaison"/>
+    <connection t1="Kappel" t2="Gunzgen"/>
+    <connection t1="Kappel" t2="Rickenbach SO"/>
+    <connection t1="Obermumpf" t2="Mumpf"/>
+    <connection t1="Obermumpf" t2="Stein"/>
+    <connection t1="Obermumpf" t2="Münchwilen"/>
+    <connection t1="Kaiseraugst" t2="Augst"/>
+    <connection t1="Kaiseraugst" t2="Giebenach"/>
+    <connection t1="Kaiseraugst" t2="Arisdorf"/>
+    <connection t1="Kaiseraugst" t2="Grossherzogtum Baden"/>
+    <connection t1="Kaiseraugst" t2="Olsberg AG"/>
+    <connection t1="Wisen" t2="Läufelfingen"/>
+    <connection t1="Wisen" t2="Zeglingen"/>
+    <connection t1="Wisen" t2="Häfelfingen"/>
+    <connection t1="Wallbach" t2="Grossherzogtum Baden"/>
+    <connection t1="Wallbach" t2="Mumpf"/>
+    <connection t1="Aarburg" t2="Starrkirch-Wil"/>
+    <connection t1="Niedergösgen" t2="Obergösgen"/>
+    <connection t1="Olsberg AG" t2="Nusshof"/>
+    <connection t1="Olsberg AG" t2="Hersberg"/>
+    <connection t1="Olsberg AG" t2="Olsberg"/>
+    <connection t1="Olsberg AG" t2="Arisdorf"/>
+    <connection t1="Winznau" t2="Obergösgen"/>
+    <connection t1="Ederswiler" t2="Roggenburg"/>
+    <connection t1="Mumpf" t2="Grossherzogtum Baden"/>
+    <connection t1="Mumpf" t2="Stein"/>
+    <connection t1="Stein" t2="Grossherzogtum Baden"/>
+    <connection t1="Stein" t2="Sisseln"/>
+    <connection t1="Stein" t2="Münchwilen"/>
+    <connection t1="Sisseln" t2="Grossherzogtum Baden"/>
+    <connection t1="Sisseln" t2="Münchwilen"/>
+  </map>
+  <resourceList>
+    <resource name="PUs"/>
+  </resourceList>
+  <playerList>
+    <player name="Basel_Stadt" optional="false" canBeDisabled="true"/>
+    <player name="Bezirk_Arlesheim" optional="false" canBeDisabled="true"/>
+    <player name="Basler_Gemeinden" optional="false" canBeDisabled="true"/>
+    <player name="Bezirk_Waldenburg" optional="false" canBeDisabled="true"/>
+    <player name="Bezirk_Liestal" optional="false" canBeDisabled="true"/>
+    <player name="Bezirk_Sissach" optional="false" canBeDisabled="true"/>
+    <alliance player="Basel_Stadt" alliance="Stadt"/>
+    <alliance player="Bezirk_Arlesheim" alliance="Land"/>
+    <alliance player="Basler_Gemeinden" alliance="Stadt"/>
+    <alliance player="Bezirk_Waldenburg" alliance="Land"/>
+    <alliance player="Bezirk_Liestal" alliance="Land"/>
+    <alliance player="Bezirk_Sissach" alliance="Land"/>
+  </playerList>
+  <unitList>
+    <unit name="Infanterie"/>
+    <unit name="Artillerie"/>
+    <unit name="Kavallerie"/>
+    <unit name="Zeughaus"/>
+    <unit name="Stadtmauer"/>
+  </unitList>
+  <gamePlay>
+    <delegate name="initDelegate" javaClass="games.strategy.triplea.delegate.InitializationDelegate" display="Initializing Delegates"/>
+    <delegate name="battle" javaClass="games.strategy.triplea.delegate.BattleDelegate" display="Combat"/>
+    <delegate name="move" javaClass="games.strategy.triplea.delegate.MoveDelegate" display="Combat Move"/>
+    <delegate name="place" javaClass="games.strategy.triplea.delegate.PlaceDelegate" display="Place Units"/>
+    <delegate name="purchase" javaClass="games.strategy.triplea.delegate.PurchaseDelegate" display="Purchase Units"/>
+    <delegate name="endTurn" javaClass="games.strategy.triplea.delegate.EndTurnDelegate" display="Turn Complete"/>
+    <delegate name="endRound" javaClass="games.strategy.triplea.delegate.EndRoundDelegate" display="Round Complete"/>
+    <delegate name="placeBid" javaClass="games.strategy.triplea.delegate.BidPlaceDelegate" display="Bid Placement"/>
+    <delegate name="bid" javaClass="games.strategy.triplea.delegate.BidPurchaseDelegate" display="Bid Purchase"/>
+    <sequence>
+      <step name="gameInitDelegate" delegate="initDelegate" maxRunCount="1"/>
+      <step name="basel_StadtBid" delegate="bid" player="Basel_Stadt" maxRunCount="1"/>
+      <step name="basel_StadtBidPlace" delegate="placeBid" player="Basel_Stadt" maxRunCount="1"/>
+      <step name="bezirk_ArlesheimBid" delegate="bid" player="Bezirk_Arlesheim" maxRunCount="1"/>
+      <step name="bezirk_ArlesheimBidPlace" delegate="placeBid" player="Bezirk_Arlesheim" maxRunCount="1"/>
+      <step name="basler_GemeindenBid" delegate="bid" player="Basler_Gemeinden" maxRunCount="1"/>
+      <step name="basler_GemeindenBidPlace" delegate="placeBid" player="Basler_Gemeinden" maxRunCount="1"/>
+      <step name="bezirk_WaldenburgBid" delegate="bid" player="Bezirk_Waldenburg" maxRunCount="1"/>
+      <step name="bezirk_WaldenburgBidPlace" delegate="placeBid" player="Bezirk_Waldenburg" maxRunCount="1"/>
+      <step name="bezirk_LiestalBid" delegate="bid" player="Bezirk_Liestal" maxRunCount="1"/>
+      <step name="bezirk_LiestalBidPlace" delegate="placeBid" player="Bezirk_Liestal" maxRunCount="1"/>
+      <step name="bezirk_SissachBid" delegate="bid" player="Bezirk_Sissach" maxRunCount="1"/>
+      <step name="bezirk_SissachBidPlace" delegate="placeBid" player="Bezirk_Sissach" maxRunCount="1"/>
+      <step name="basel_StadtPurchase" delegate="purchase" player="Basel_Stadt"/>
+      <step name="basel_StadtCombatMove" delegate="move" player="Basel_Stadt"/>
+      <step name="basel_StadtBattle" delegate="battle" player="Basel_Stadt"/>
+      <step name="basel_StadtNonCombatMove" delegate="move" player="Basel_Stadt" display="Non Combat Move"/>
+      <step name="basel_StadtPlace" delegate="place" player="Basel_Stadt"/>
+      <step name="basel_StadtEndTurn" delegate="endTurn" player="Basel_Stadt"/>
+      <step name="bezirk_ArlesheimPurchase" delegate="purchase" player="Bezirk_Arlesheim"/>
+      <step name="bezirk_ArlesheimCombatMove" delegate="move" player="Bezirk_Arlesheim"/>
+      <step name="bezirk_ArlesheimBattle" delegate="battle" player="Bezirk_Arlesheim"/>
+      <step name="bezirk_ArlesheimNonCombatMove" delegate="move" player="Bezirk_Arlesheim" display="Non Combat Move"/>
+      <step name="bezirk_ArlesheimPlace" delegate="place" player="Bezirk_Arlesheim"/>
+      <step name="bezirk_ArlesheimEndTurn" delegate="endTurn" player="Bezirk_Arlesheim"/>
+      <step name="basler_GemeindenPurchase" delegate="purchase" player="Basler_Gemeinden"/>
+      <step name="basler_GemeindenCombatMove" delegate="move" player="Basler_Gemeinden"/>
+      <step name="basler_GemeindenBattle" delegate="battle" player="Basler_Gemeinden"/>
+      <step name="basler_GemeindenNonCombatMove" delegate="move" player="Basler_Gemeinden" display="Non Combat Move"/>
+      <step name="basler_GemeindenPlace" delegate="place" player="Basler_Gemeinden"/>
+      <step name="basler_GemeindenEndTurn" delegate="endTurn" player="Basler_Gemeinden"/>
+      <step name="bezirk_WaldenburgPurchase" delegate="purchase" player="Bezirk_Waldenburg"/>
+      <step name="bezirk_WaldenburgCombatMove" delegate="move" player="Bezirk_Waldenburg"/>
+      <step name="bezirk_WaldenburgBattle" delegate="battle" player="Bezirk_Waldenburg"/>
+      <step name="bezirk_WaldenburgNonCombatMove" delegate="move" player="Bezirk_Waldenburg" display="Non Combat Move"/>
+      <step name="bezirk_WaldenburgPlace" delegate="place" player="Bezirk_Waldenburg"/>
+      <step name="bezirk_WaldenburgEndTurn" delegate="endTurn" player="Bezirk_Waldenburg"/>
+      <step name="bezirk_LiestalPurchase" delegate="purchase" player="Bezirk_Liestal"/>
+      <step name="bezirk_LiestalCombatMove" delegate="move" player="Bezirk_Liestal"/>
+      <step name="bezirk_LiestalBattle" delegate="battle" player="Bezirk_Liestal"/>
+      <step name="bezirk_LiestalNonCombatMove" delegate="move" player="Bezirk_Liestal" display="Non Combat Move"/>
+      <step name="bezirk_LiestalPlace" delegate="place" player="Bezirk_Liestal"/>
+      <step name="bezirk_LiestalEndTurn" delegate="endTurn" player="Bezirk_Liestal"/>
+      <step name="bezirk_SissachPurchase" delegate="purchase" player="Bezirk_Sissach"/>
+      <step name="bezirk_SissachCombatMove" delegate="move" player="Bezirk_Sissach"/>
+      <step name="bezirk_SissachBattle" delegate="battle" player="Bezirk_Sissach"/>
+      <step name="bezirk_SissachNonCombatMove" delegate="move" player="Bezirk_Sissach" display="Non Combat Move"/>
+      <step name="bezirk_SissachPlace" delegate="place" player="Bezirk_Sissach"/>
+      <step name="bezirk_SissachEndTurn" delegate="endTurn" player="Bezirk_Sissach"/>
+      <step name="endRoundStep" delegate="endRound"/>
+    </sequence>
+  </gamePlay>
+  <production>
+    <productionRule name="buyInfanterie">
+      <cost resource="PUs" quantity="3"/>
+      <result resourceOrUnit="Infanterie" quantity="1"/>
+    </productionRule>
+    <productionRule name="buyArtillerie">
+      <cost resource="PUs" quantity="4"/>
+      <result resourceOrUnit="Artillerie" quantity="1"/>
+    </productionRule>
+    <productionRule name="buyKavallerie">
+      <cost resource="PUs" quantity="5"/>
+      <result resourceOrUnit="Kavallerie" quantity="1"/>
+    </productionRule>
+    <productionRule name="buyZeughaus">
+      <cost resource="PUs" quantity="15"/>
+      <result resourceOrUnit="Zeughaus" quantity="1"/>
+    </productionRule>
+    <productionFrontier name="production">
+      <frontierRules name="buyInfanterie"/>
+      <frontierRules name="buyArtillerie"/>
+      <frontierRules name="buyKavallerie"/>
+      <frontierRules name="buyZeughaus"/>
+    </productionFrontier>
+    <playerProduction player="Basel_Stadt" frontier="production"/>
+    <playerProduction player="Bezirk_Arlesheim" frontier="production"/>
+    <playerProduction player="Basler_Gemeinden" frontier="production"/>
+    <playerProduction player="Bezirk_Waldenburg" frontier="production"/>
+    <playerProduction player="Bezirk_Liestal" frontier="production"/>
+    <playerProduction player="Bezirk_Sissach" frontier="production"/>
+  </production>
+  <attachmentList>
+    <attachment name="techAttachment" attachTo="Basel_Stadt" javaClass="games.strategy.triplea.attachments.TechAttachment" type="player">
+      <option name="heavyBomber" value="false"/>
+    </attachment>
+    <attachment name="techAttachment" attachTo="Bezirk_Arlesheim" javaClass="games.strategy.triplea.attachments.TechAttachment" type="player">
+      <option name="heavyBomber" value="false"/>
+    </attachment>
+    <attachment name="techAttachment" attachTo="Basler_Gemeinden" javaClass="games.strategy.triplea.attachments.TechAttachment" type="player">
+      <option name="heavyBomber" value="false"/>
+    </attachment>
+    <attachment name="techAttachment" attachTo="Bezirk_Waldenburg" javaClass="games.strategy.triplea.attachments.TechAttachment" type="player">
+      <option name="heavyBomber" value="false"/>
+    </attachment>
+    <attachment name="techAttachment" attachTo="Bezirk_Liestal" javaClass="games.strategy.triplea.attachments.TechAttachment" type="player">
+      <option name="heavyBomber" value="false"/>
+    </attachment>
+    <attachment name="techAttachment" attachTo="Bezirk_Sissach" javaClass="games.strategy.triplea.attachments.TechAttachment" type="player">
+      <option name="heavyBomber" value="false"/>
+    </attachment>
+    <attachment name="unitAttachment" attachTo="Infanterie" javaClass="games.strategy.triplea.attachments.UnitAttachment" type="unitType">
+      <option name="movement" value="1"/>
+      <option name="attack" value="1"/>
+      <option name="defense" value="2"/>
+      <option name="artillerySupportable" value="true"/>
+    </attachment>
+    <attachment name="unitAttachment" attachTo="Artillerie" javaClass="games.strategy.triplea.attachments.UnitAttachment" type="unitType">
+      <option name="movement" value="1"/>
+      <option name="attack" value="2"/>
+      <option name="defense" value="2"/>
+      <option name="artillery" value="true"/>
+    </attachment>
+    <attachment name="unitAttachment" attachTo="Kavallerie" javaClass="games.strategy.triplea.attachments.UnitAttachment" type="unitType">
+      <option name="movement" value="2"/>
+      <option name="attack" value="3"/>
+      <option name="defense" value="2"/>
+      <option name="canBlitz" value="true"/>
+    </attachment>
+    <attachment name="unitAttachment" attachTo="Zeughaus" javaClass="games.strategy.triplea.attachments.UnitAttachment" type="unitType">
+      <option name="isFactory" value="true"/>
+    </attachment>
+    <attachment name="unitAttachment" attachTo="Stadtmauer" javaClass="games.strategy.triplea.attachments.UnitAttachment" type="unitType">
+      <option name="movement" value="0"/>
+      <option name="attack" value="0"/>
+      <option name="defense" value="4"/>
+      <option name="hitPoints" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Aarburg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Aedermannsdorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Aesch" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Allschwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Anwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="3"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Arboldswil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="4"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Arisdorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Arlesheim" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="8"/>
+      <option name="capital" value="Bezirk_Arlesheim"/>
+      <option name="victoryCity" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Augst" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Balsthal" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Basel" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="28"/>
+      <option name="capital" value="Basel_Stadt"/>
+      <option name="victoryCity" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Beinwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Benken" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Bennwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Bettingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="3"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Biel" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Binningen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Blauen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Bottmingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Breitenbach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Bretzwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="4"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Brislach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Bubendorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="5"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Buckten" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Burg im Leimental" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Buus" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Bärschwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Bättwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Böckten" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Büren" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Büsserach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Châtillon" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Corban" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Courchapoix" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Courrendlin" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Courroux" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Courtételle" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Delémont" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Develier" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Diegten" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Diepflingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="4"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Dittingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Dornach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Duggingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Dulliken" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Däniken" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Ederswiler" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Egerkingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Eiken" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Eptingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Erlinsbach AG" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Erlinsbach SO" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Erschwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Ettingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Fehren" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Frankreich" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Frenkendorf / Hülftenschanz" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="7"/>
+      <option name="victoryCity" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Füllinsdorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Gelterkinden" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="9"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Gempen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Giebenach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Gipf-Oberfrick" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Grellingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Gretzenbach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Grindel" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Grossherzogtum Baden" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Gunzgen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Hauenstein-Ifenthal" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Hellikon" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Hemmiken" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Hersberg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Himmelried" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Hochwald" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Hofstetten" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Holderbank" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Häfelfingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Hägendorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Härkingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Hölstein" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Itingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Kaiseraugst" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Kappel" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Kienberg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Kilchberg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Kleinhüningen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="4"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Kleinlützel" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Känerkinden" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Lampenberg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Langenbruck" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Laufen Stadt" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Laufen Vorstadt" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Laupersdorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Lausen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Lauwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="3"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Liedertswil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Liesberg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Liestal" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="9"/>
+      <option name="capital" value="Bezirk_Liestal"/>
+      <option name="victoryCity" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Lostorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Lupsingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="4"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Läufelfingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Magden" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Maisprach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Matzendorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Meltingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Mervelier" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Mettembert" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Metzerlen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Montsevelier" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Movelier" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Mumpf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Muttenz" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="4"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Möhlin" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Mümliswil-Ramiswil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Münchenstein" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="3"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Münchwilen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Nenzlingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Niederdorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Niedergösgen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Nuglar-St. Pantaleon" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Nunningen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Nusshof" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Oberbuchsiten" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Oberdorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Obergösgen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Obermumpf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Oberwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Oftringen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Olsberg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Olsberg AG" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Olten" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Oltingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Ormalingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Pfeffingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Pleigne" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Pratteln" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Ramlinsburg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Rebeuvelier" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Reigoldswil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="13"/>
+      <option name="capital" value="Basler_Gemeinden"/>
+      <option name="victoryCity" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Reinach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="2"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Rheinfelden" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Rickenbach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Rickenbach SO" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Riehen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="5"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Rodersdorf" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Roggenburg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Rossemaison" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Rothenfluh" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Röschenz" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Rümlingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Rünenberg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Safenwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Schelten" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Schupfart" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Schönenbuch" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Seehof" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Seewen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Seltisberg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Sissach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="6"/>
+      <option name="capital" value="Bezirk_Sissach"/>
+      <option name="victoryCity" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Sisseln" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Soyhières" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Starrkirch-Wil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Stein" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Stüsslingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Tecknau" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Tenniken" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Therwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Thürnen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Titterten" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="4"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Trimbach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Vellerat" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Vermes" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Vicques" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Wahlen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Waldenburg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="8"/>
+      <option name="capital" value="Bezirk_Waldenburg"/>
+      <option name="victoryCity" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Wallbach" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Walterswil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Wangen bei Olten" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Wegenstetten" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Wenslingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Wintersingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Winznau" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Wisen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Witterswil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Wittinsburg" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Wittnau" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Wölflinswil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Zeglingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Zeiningen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Ziefen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="4"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Zullwil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Zunzgen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="1"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Zuzgen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <attachment name="territoryAttachment" attachTo="Zwingen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
+      <option name="production" value="0"/>
+      <option name="isImpassable" value="true"/>
+    </attachment>
+    <!-- Sieg Stadt: Liestal und Frenkendorf (Huelftenschanz) plus 2 der uebrigen 3 Bezirkshauptorte -->
+    <attachment name="conditionAttachment_Stadt_Pflicht" attachTo="Basel_Stadt" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="alliedOwnershipTerritories" value="Liestal:Frenkendorf / Hülftenschanz" count="2"/>
+    </attachment>
+    <attachment name="conditionAttachment_Stadt_Bezirke" attachTo="Basel_Stadt" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="alliedOwnershipTerritories" value="Arlesheim:Sissach:Waldenburg" count="2"/>
+    </attachment>
+    <attachment name="triggerAttachment_Sieg_Stadt" attachTo="Basel_Stadt" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="conditions" value="conditionAttachment_Stadt_Pflicht:conditionAttachment_Stadt_Bezirke"/>
+      <option name="players" value="Basel_Stadt:Basler_Gemeinden"/>
+      <option name="victory" value="SIEG_STADT"/>
+      <option name="uses" value="1"/>
+    </attachment>
+    <!-- Sieg Land: alle eroberbaren Gebiete -->
+    <attachment name="conditionAttachment_Land_Alles" attachTo="Bezirk_Liestal" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="alliedOwnershipTerritories" value="Aesch:Allschwil:Anwil:Arboldswil:Arisdorf:Arlesheim:Augst:Basel:Benken:Bennwil:Bettingen:Biel:Binningen:Bottmingen:Bretzwil:Bubendorf:Buckten:Buus:Böckten:Diegten:Diepflingen:Eptingen:Ettingen:Frenkendorf / Hülftenschanz:Füllinsdorf:Gelterkinden:Giebenach:Hemmiken:Hersberg:Häfelfingen:Hölstein:Itingen:Kilchberg:Kleinhüningen:Känerkinden:Lampenberg:Langenbruck:Lausen:Lauwil:Liedertswil:Liestal:Lupsingen:Läufelfingen:Maisprach:Muttenz:Münchenstein:Niederdorf:Nusshof:Oberdorf:Oberwil:Olsberg:Oltingen:Ormalingen:Pfeffingen:Pratteln:Ramlinsburg:Reigoldswil:Reinach:Rickenbach:Riehen:Rothenfluh:Rümlingen:Rünenberg:Schönenbuch:Seltisberg:Sissach:Tecknau:Tenniken:Therwil:Thürnen:Titterten:Waldenburg:Wenslingen:Wintersingen:Wittinsburg:Zeglingen:Ziefen:Zunzgen" count="78"/>
+    </attachment>
+    <attachment name="triggerAttachment_Sieg_Land" attachTo="Bezirk_Liestal" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="conditions" value="conditionAttachment_Land_Alles"/>
+      <option name="players" value="Bezirk_Arlesheim:Bezirk_Liestal:Bezirk_Sissach:Bezirk_Waldenburg"/>
+      <option name="victory" value="SIEG_LAND"/>
+      <option name="uses" value="1"/>
+    </attachment>
+  </attachmentList>
+  <initialize>
+    <ownerInitialize>
+      <territoryOwner territory="Aesch" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Allschwil" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Anwil" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Arboldswil" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Arisdorf" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Arlesheim" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Augst" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Basel" owner="Basel_Stadt"/>
+      <territoryOwner territory="Benken" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Bennwil" owner="Bezirk_Waldenburg"/>
+      <territoryOwner territory="Bettingen" owner="Basel_Stadt"/>
+      <territoryOwner territory="Biel" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Binningen" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Bottmingen" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Bretzwil" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Bubendorf" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Buckten" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Buus" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Böckten" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Diegten" owner="Bezirk_Waldenburg"/>
+      <territoryOwner territory="Diepflingen" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Eptingen" owner="Bezirk_Waldenburg"/>
+      <territoryOwner territory="Ettingen" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Frenkendorf / Hülftenschanz" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Füllinsdorf" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Gelterkinden" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Giebenach" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Hemmiken" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Hersberg" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Häfelfingen" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Hölstein" owner="Bezirk_Waldenburg"/>
+      <territoryOwner territory="Itingen" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Kilchberg" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Kleinhüningen" owner="Basel_Stadt"/>
+      <territoryOwner territory="Känerkinden" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Lampenberg" owner="Bezirk_Waldenburg"/>
+      <territoryOwner territory="Langenbruck" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Lausen" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Lauwil" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Liedertswil" owner="Bezirk_Waldenburg"/>
+      <territoryOwner territory="Liestal" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Lupsingen" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Läufelfingen" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Maisprach" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Muttenz" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Münchenstein" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Niederdorf" owner="Bezirk_Waldenburg"/>
+      <territoryOwner territory="Nusshof" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Oberdorf" owner="Bezirk_Waldenburg"/>
+      <territoryOwner territory="Oberwil" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Olsberg" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Oltingen" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Ormalingen" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Pfeffingen" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Pratteln" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Ramlinsburg" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Reigoldswil" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Reinach" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Rickenbach" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Riehen" owner="Basel_Stadt"/>
+      <territoryOwner territory="Rothenfluh" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Rümlingen" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Rünenberg" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Schönenbuch" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Seltisberg" owner="Bezirk_Liestal"/>
+      <territoryOwner territory="Sissach" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Tecknau" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Tenniken" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Therwil" owner="Bezirk_Arlesheim"/>
+      <territoryOwner territory="Thürnen" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Titterten" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Waldenburg" owner="Bezirk_Waldenburg"/>
+      <territoryOwner territory="Wenslingen" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Wintersingen" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Wittinsburg" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Zeglingen" owner="Bezirk_Sissach"/>
+      <territoryOwner territory="Ziefen" owner="Basler_Gemeinden"/>
+      <territoryOwner territory="Zunzgen" owner="Bezirk_Sissach"/>
+    </ownerInitialize>
+    <unitInitialize>
+      <unitPlacement unitType="Infanterie" territory="Aesch" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Allschwil" quantity="3" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Anwil" quantity="1" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Kavallerie" territory="Anwil" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Arboldswil" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Arisdorf" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Arlesheim" quantity="7" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Artillerie" territory="Arlesheim" quantity="3" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Kavallerie" territory="Arlesheim" quantity="2" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Zeughaus" territory="Arlesheim" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Augst" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Basel" quantity="10" owner="Basel_Stadt"/>
+      <unitPlacement unitType="Artillerie" territory="Basel" quantity="3" owner="Basel_Stadt"/>
+      <unitPlacement unitType="Kavallerie" territory="Basel" quantity="1" owner="Basel_Stadt"/>
+      <unitPlacement unitType="Zeughaus" territory="Basel" quantity="1" owner="Basel_Stadt"/>
+      <unitPlacement unitType="Stadtmauer" territory="Basel" quantity="3" owner="Basel_Stadt"/>
+      <unitPlacement unitType="Infanterie" territory="Benken" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Bennwil" quantity="1" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Infanterie" territory="Bettingen" quantity="1" owner="Basel_Stadt"/>
+      <unitPlacement unitType="Infanterie" territory="Biel" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Binningen" quantity="3" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Artillerie" territory="Binningen" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Bottmingen" quantity="2" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Bretzwil" quantity="1" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Bubendorf" quantity="4" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Artillerie" territory="Bubendorf" quantity="1" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Buckten" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Buus" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Böckten" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Diegten" quantity="1" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Infanterie" territory="Diepflingen" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Eptingen" quantity="1" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Infanterie" territory="Ettingen" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Frenkendorf / Hülftenschanz" quantity="3" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Artillerie" territory="Frenkendorf / Hülftenschanz" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Füllinsdorf" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Gelterkinden" quantity="6" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Artillerie" territory="Gelterkinden" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Kavallerie" territory="Gelterkinden" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Zeughaus" territory="Gelterkinden" quantity="1" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Stadtmauer" territory="Gelterkinden" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Giebenach" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Hemmiken" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Hersberg" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Häfelfingen" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Hölstein" quantity="1" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Infanterie" territory="Itingen" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Kilchberg" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Kleinhüningen" quantity="1" owner="Basel_Stadt"/>
+      <unitPlacement unitType="Infanterie" territory="Känerkinden" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Lampenberg" quantity="1" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Infanterie" territory="Lausen" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Lauwil" quantity="1" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Liedertswil" quantity="2" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Infanterie" territory="Liestal" quantity="5" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Artillerie" territory="Liestal" quantity="2" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Kavallerie" territory="Liestal" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Zeughaus" territory="Liestal" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Stadtmauer" territory="Liestal" quantity="2" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Lupsingen" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Maisprach" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Muttenz" quantity="4" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Artillerie" territory="Muttenz" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Münchenstein" quantity="5" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Artillerie" territory="Münchenstein" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Niederdorf" quantity="3" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Infanterie" territory="Nusshof" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Oberdorf" quantity="3" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Artillerie" territory="Oberdorf" quantity="1" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Infanterie" territory="Oberwil" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Olsberg" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Oltingen" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Ormalingen" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Pfeffingen" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Pratteln" quantity="2" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Ramlinsburg" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Reigoldswil" quantity="8" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Artillerie" territory="Reigoldswil" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Kavallerie" territory="Reigoldswil" quantity="1" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Zeughaus" territory="Reigoldswil" quantity="1" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Stadtmauer" territory="Reigoldswil" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Reinach" quantity="2" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Rickenbach" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Riehen" quantity="1" owner="Basel_Stadt"/>
+      <unitPlacement unitType="Infanterie" territory="Rothenfluh" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Rümlingen" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Rünenberg" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Schönenbuch" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Seltisberg" quantity="1" owner="Bezirk_Liestal"/>
+      <unitPlacement unitType="Infanterie" territory="Sissach" quantity="5" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Artillerie" territory="Sissach" quantity="2" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Kavallerie" territory="Sissach" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Zeughaus" territory="Sissach" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Tecknau" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Tenniken" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Therwil" quantity="1" owner="Bezirk_Arlesheim"/>
+      <unitPlacement unitType="Infanterie" territory="Thürnen" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Titterten" quantity="2" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Waldenburg" quantity="7" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Artillerie" territory="Waldenburg" quantity="2" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Kavallerie" territory="Waldenburg" quantity="2" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Zeughaus" territory="Waldenburg" quantity="1" owner="Bezirk_Waldenburg"/>
+      <unitPlacement unitType="Infanterie" territory="Wenslingen" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Wintersingen" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Wittinsburg" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Zeglingen" quantity="1" owner="Bezirk_Sissach"/>
+      <unitPlacement unitType="Infanterie" territory="Ziefen" quantity="3" owner="Basler_Gemeinden"/>
+      <unitPlacement unitType="Infanterie" territory="Zunzgen" quantity="1" owner="Bezirk_Sissach"/>
+    </unitInitialize>
+    <resourceInitialize>
+      <resourceGiven player="Basel_Stadt" resource="PUs" quantity="40"/>
+      <resourceGiven player="Bezirk_Arlesheim" resource="PUs" quantity="30"/>
+      <resourceGiven player="Basler_Gemeinden" resource="PUs" quantity="59"/>
+      <resourceGiven player="Bezirk_Waldenburg" resource="PUs" quantity="24"/>
+      <resourceGiven player="Bezirk_Liestal" resource="PUs" quantity="27"/>
+      <resourceGiven player="Bezirk_Sissach" resource="PUs" quantity="30"/>
+    </resourceInitialize>
+  </initialize>
+  <propertyList>
+    <property name="Basel_Stadt bid" value="0" editable="true">
+      <number min="0" max="1000"/>
+    </property>
+    <property name="Bezirk_Arlesheim bid" value="0" editable="true">
+      <number min="0" max="1000"/>
+    </property>
+    <property name="Basler_Gemeinden bid" value="0" editable="true">
+      <number min="0" max="1000"/>
+    </property>
+    <property name="Bezirk_Waldenburg bid" value="0" editable="true">
+      <number min="0" max="1000"/>
+    </property>
+    <property name="Bezirk_Liestal bid" value="0" editable="true">
+      <number min="0" max="1000"/>
+    </property>
+    <property name="Bezirk_Sissach bid" value="0" editable="true">
+      <number min="0" max="1000"/>
+    </property>
+    <property name="Low Luck" value="false" editable="true">
+      <boolean/>
+    </property>
+    <property name="WW2V2" value="true" editable="false">
+      <boolean/>
+    </property>
+    <property name="Triggered Victory" value="true" editable="false">
+      <boolean/>
+    </property>
+    <property name="Use Triggers" value="true" editable="false">
+      <boolean/>
+    </property>
+    <property name="neutralCharge" value="9999999"/>
+    <property name="maxFactoriesPerTerritory" value="1"/>
+    <property name="mapName" value="switzerland_basel_civil_war_1833" editable="false"/>
+  </propertyList>
+</game>

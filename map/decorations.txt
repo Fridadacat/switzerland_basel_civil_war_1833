@@ -1,0 +1,6 @@
+wappen_SO.png  (2487,2231) (2923,3055)
+wappen_BE.png  (1117,2085) (132,2812)
+wappen_AG.png  (4053,639)
+wappen_FR.png  (545,850)
+wappen_DE.png  (3222,161)
+wappen_Gelterkinden.png  (4193,1999)
