@@ -1,5 +1,5 @@
 map_name: switzerland_basel_civil_war_1833
-version: 11
+version: 12
 games:
   - game_name: Basler Wirren 1833
     file_name: basler_wirren_1833.xml
